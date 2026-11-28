@@ -1,0 +1,480 @@
+<section id="239:2201" name="Debt &amp; Installments attributes" x="24703" y="6849" width="28743" height="7459">
+  <section id="90:296" name="Attributes" x="6714" y="2421" width="5632" height="2890">
+    <table id="89:40" x="240" y="557" tableNumRows="22" tableNumColumns="1" width="414" height="1672">
+      <table-cell id="T89:40;89:2;89:30" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="414" height="76">Attribute</table-cell>
+      <table-cell id="T89:40;89:3;89:30" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="414" height="76">Debt / Contract ID</table-cell>
+      <table-cell id="T89:40;89:4;89:30" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="414" height="76">Credit ID</table-cell>
+      <table-cell id="T89:40;89:5;89:30" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="414" height="76">Tracking Code</table-cell>
+      <table-cell id="T89:40;89:6;89:30" x="0" y="304" tableCellRowIndex="4" tableCellColumnIndex="0" width="414" height="76">Product Type: BNPL / C-Credit</table-cell>
+      <table-cell id="T89:40;89:8;89:30" x="0" y="380" tableCellRowIndex="5" tableCellColumnIndex="0" width="414" height="76">Purchase</table-cell>
+      <table-cell id="T89:40;89:10;89:30" x="0" y="456" tableCellRowIndex="6" tableCellColumnIndex="0" width="414" height="76">Fund Provider</table-cell>
+      <table-cell id="T89:40;89:11;89:30" x="0" y="532" tableCellRowIndex="7" tableCellColumnIndex="0" width="414" height="76">Original Principal / اصل بدهی</table-cell>
+      <table-cell id="T89:40;89:12;89:30" x="0" y="608" tableCellRowIndex="8" tableCellColumnIndex="0" width="414" height="76">Interest / سود</table-cell>
+      <table-cell id="T89:40;89:13;89:30" x="0" y="684" tableCellRowIndex="9" tableCellColumnIndex="0" width="414" height="76">Fee / کارمزد</table-cell>
+      <table-cell id="T89:40;89:14;89:30" x="0" y="760" tableCellRowIndex="10" tableCellColumnIndex="0" width="414" height="76">Penalty / جریمه</table-cell>
+      <table-cell id="T89:40;89:15;89:30" x="0" y="836" tableCellRowIndex="11" tableCellColumnIndex="0" width="414" height="76">Total Payable / کل بدهی</table-cell>
+      <table-cell id="T89:40;89:16;89:30" x="0" y="912" tableCellRowIndex="12" tableCellColumnIndex="0" width="414" height="76">Paid Amount / پرداخت‌شده</table-cell>
+      <table-cell id="T89:40;89:17;89:30" x="0" y="988" tableCellRowIndex="13" tableCellColumnIndex="0" width="414" height="76">Outstanding Balance / مانده بدهی</table-cell>
+      <table-cell id="T89:40;89:18;89:30" x="0" y="1064" tableCellRowIndex="14" tableCellColumnIndex="0" width="414" height="76">Contract Creation Date</table-cell>
+      <table-cell id="T89:40;89:19;89:30" x="0" y="1140" tableCellRowIndex="15" tableCellColumnIndex="0" width="414" height="76">Repayment Period</table-cell>
+      <table-cell id="T89:40;89:21;89:30" x="0" y="1216" tableCellRowIndex="16" tableCellColumnIndex="0" width="414" height="76">Debt Status</table-cell>
+      <table-cell id="T89:40;89:22;89:30" x="0" y="1292" tableCellRowIndex="17" tableCellColumnIndex="0" width="414" height="76">Delinquency / وضعیت معوق</table-cell>
+      <table-cell id="T89:40;89:23;89:30" x="0" y="1368" tableCellRowIndex="18" tableCellColumnIndex="0" width="414" height="76">Installment Count</table-cell>
+      <table-cell id="T89:40;89:24;89:30" x="0" y="1444" tableCellRowIndex="19" tableCellColumnIndex="0" width="414" height="76">Repayment Method</table-cell>
+      <table-cell id="T89:40;89:25;89:30" x="0" y="1520" tableCellRowIndex="20" tableCellColumnIndex="0" width="414" height="76">Penalty Rate / Grace Period</table-cell>
+      <table-cell id="T89:40;89:27;89:30" x="0" y="1596" tableCellRowIndex="21" tableCellColumnIndex="0" width="414" height="76">Refund</table-cell>
+    </table>
+    <table id="90:203" x="4552" y="376" tableNumRows="11" tableNumColumns="2" width="759.7763671875" height="980">
+      <table-cell id="T90:203;90:32;90:43" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="343.88818359375" height="76">Attribute مشتق‌شده</table-cell>
+      <table-cell id="T90:203;90:32;90:44" x="343.88818359375" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="415.88818359375" height="76">کاربرد بالقوه</table-cell>
+      <table-cell id="T90:203;90:33;90:43" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="343.88818359375" height="76">تعداد اقساط پرداخت‌نشده</table-cell>
+      <table-cell id="T90:203;90:33;90:44" x="343.88818359375" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="415.88818359375" height="76">نمایش پیشرفت بازپرداخت</table-cell>
+      <table-cell id="T90:203;90:34;90:43" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="343.88818359375" height="76">تعداد اقساط معوق</table-cell>
+      <table-cell id="T90:203;90:34;90:44" x="343.88818359375" y="152" tableCellRowIndex="2" tableCellColumnIndex="1" width="415.88818359375" height="76">هشدار و مدیریت بدهی</table-cell>
+      <table-cell id="T90:203;90:35;90:43" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="343.88818359375" height="76">نزدیک‌ترین سررسید</table-cell>
+      <table-cell id="T90:203;90:35;90:44" x="343.88818359375" y="228" tableCellRowIndex="3" tableCellColumnIndex="1" width="415.88818359375" height="76">نمایش Next Payment</table-cell>
+      <table-cell id="T90:203;90:36;90:43" x="0" y="304" tableCellRowIndex="4" tableCellColumnIndex="0" width="343.88818359375" height="76">مجموع تعهدات ۳۰ روز آینده</table-cell>
+      <table-cell id="T90:203;90:36;90:44" x="343.88818359375" y="304" tableCellRowIndex="4" tableCellColumnIndex="1" width="415.88818359375" height="76">پیش‌بینی فشار بازپرداخت</table-cell>
+      <table-cell id="T90:203;90:37;90:43" x="0" y="380" tableCellRowIndex="5" tableCellColumnIndex="0" width="343.88818359375" height="76">درصد پیشرفت تسویه</table-cell>
+      <table-cell id="T90:203;90:37;90:44" x="343.88818359375" y="380" tableCellRowIndex="5" tableCellColumnIndex="1" width="415.88818359375" height="76">Progress Indicator</table-cell>
+      <table-cell id="T90:203;90:38;90:43" x="0" y="456" tableCellRowIndex="6" tableCellColumnIndex="0" width="343.88818359375" height="76">تعداد روزهای تأخیر (DPD)</table-cell>
+      <table-cell id="T90:203;90:38;90:44" x="343.88818359375" y="456" tableCellRowIndex="6" tableCellColumnIndex="1" width="415.88818359375" height="76">تشخیص شدت تأخیر</table-cell>
+      <table-cell id="T90:203;90:39;90:43" x="0" y="532" tableCellRowIndex="7" tableCellColumnIndex="0" width="343.88818359375" height="112">مبلغ لازم برای رفع معوقی</table-cell>
+      <table-cell id="T90:203;90:39;90:44" x="343.88818359375" y="532" tableCellRowIndex="7" tableCellColumnIndex="1" width="415.88818359375" height="112">اقدام مستقیم برای بازگشت به وضعیت بدون بدهی</table-cell>
+      <table-cell id="T90:203;90:40;90:43" x="0" y="644" tableCellRowIndex="8" tableCellColumnIndex="0" width="343.88818359375" height="112">مجموع بدهی کاربر در تمام محصولات</table-cell>
+      <table-cell id="T90:203;90:40;90:44" x="343.88818359375" y="644" tableCellRowIndex="8" tableCellColumnIndex="1" width="415.88818359375" height="112">Unified Debt Overview</table-cell>
+      <table-cell id="T90:203;90:41;90:43" x="0" y="756" tableCellRowIndex="9" tableCellColumnIndex="0" width="343.88818359375" height="112">مبلغ قابل پرداخت برای تسویه کامل</table-cell>
+      <table-cell id="T90:203;90:41;90:44" x="343.88818359375" y="756" tableCellRowIndex="9" tableCellColumnIndex="1" width="415.88818359375" height="112">Early repayment</table-cell>
+      <table-cell id="T90:203;90:42;90:43" x="0" y="868" tableCellRowIndex="10" tableCellColumnIndex="0" width="343.88818359375" height="112">اثر بازپرداخت روی اعتبار قابل استفاده</table-cell>
+      <table-cell id="T90:203;90:42;90:44" x="343.88818359375" y="868" tableCellRowIndex="10" tableCellColumnIndex="1" width="415.88818359375" height="112">شفاف‌سازی Revolve و اعتبار غیرریوالو</table-cell>
+    </table>
+    <shape-with-text id="90:259" x="198" y="234" width="1847" height="77" name="ROUNDED_RECTANGLE">Debt Attributes</shape-with-text>
+    <shape-with-text id="139:4276" x="198" y="419" width="689" height="77" name="ROUNDED_RECTANGLE">Credit-related</shape-with-text>
+    <shape-with-text id="139:4303" x="1066" y="419" width="979" height="77" name="ROUNDED_RECTANGLE">out of system</shape-with-text>
+    <shape-with-text id="90:293" x="4551" y="234" width="761" height="77" name="ROUNDED_RECTANGLE">Attributes valuable for UX</shape-with-text>
+    <shape-with-text id="90:300" x="2424" y="234" width="1750" height="77" name="ROUNDED_RECTANGLE">Installment Attributes</shape-with-text>
+    <table id="91:458" x="2424" y="376" tableNumRows="20" tableNumColumns="1" width="320" height="1628">
+      <table-cell id="T91:458;91:45;91:69" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="320" height="76">Attribute</table-cell>
+      <table-cell id="T91:458;91:46;91:69" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="320" height="76">Installment ID</table-cell>
+      <table-cell id="T91:458;91:47;91:69" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="320" height="76">Parent Contract / Debt</table-cell>
+      <table-cell id="T91:458;91:48;91:69" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="320" height="112">Installment Number/ position</table-cell>
+      <table-cell id="T91:458;91:49;91:69" x="0" y="340" tableCellRowIndex="4" tableCellColumnIndex="0" width="320" height="76">Due Date</table-cell>
+      <table-cell id="T91:458;91:50;91:69" x="0" y="416" tableCellRowIndex="5" tableCellColumnIndex="0" width="320" height="76">Payment Date</table-cell>
+      <table-cell id="T91:458;91:51;91:69" x="0" y="492" tableCellRowIndex="6" tableCellColumnIndex="0" width="320" height="76">Days Past Due</table-cell>
+      <table-cell id="T91:458;91:52;91:69" x="0" y="568" tableCellRowIndex="7" tableCellColumnIndex="0" width="320" height="76">Principal Amount</table-cell>
+      <table-cell id="T91:458;91:53;91:69" x="0" y="644" tableCellRowIndex="8" tableCellColumnIndex="0" width="320" height="76">Fee Amount</table-cell>
+      <table-cell id="T91:458;91:54;91:69" x="0" y="720" tableCellRowIndex="9" tableCellColumnIndex="0" width="320" height="76">Penalty Amount</table-cell>
+      <table-cell id="T91:458;91:56;91:69" x="0" y="796" tableCellRowIndex="10" tableCellColumnIndex="0" width="320" height="76">Paid Amount</table-cell>
+      <table-cell id="T91:458;91:57;91:69" x="0" y="872" tableCellRowIndex="11" tableCellColumnIndex="0" width="320" height="76">Remaining Amount</table-cell>
+      <table-cell id="T91:458;91:58;91:69" x="0" y="948" tableCellRowIndex="12" tableCellColumnIndex="0" width="320" height="76">Partial Payment Amount</table-cell>
+      <table-cell id="T91:458;91:59;91:69" x="0" y="1024" tableCellRowIndex="13" tableCellColumnIndex="0" width="320" height="76">Payment Status</table-cell>
+      <table-cell id="T91:458;91:61;91:69" x="0" y="1100" tableCellRowIndex="14" tableCellColumnIndex="0" width="320" height="76">Payment Method</table-cell>
+      <table-cell id="T91:458;91:62;91:69" x="0" y="1176" tableCellRowIndex="15" tableCellColumnIndex="0" width="320" height="112">Payment Source: User / System</table-cell>
+      <table-cell id="T91:458;91:63;91:69" x="0" y="1288" tableCellRowIndex="16" tableCellColumnIndex="0" width="320" height="76">Payment History</table-cell>
+      <table-cell id="T91:458;91:64;91:69" x="0" y="1364" tableCellRowIndex="17" tableCellColumnIndex="0" width="320" height="112">Grace period Type: Soft / Hard</table-cell>
+      <table-cell id="T91:458;91:65;91:69" x="0" y="1476" tableCellRowIndex="18" tableCellColumnIndex="0" width="320" height="76">Grace Period</table-cell>
+      <table-cell id="T91:458;91:66;91:69" x="0" y="1552" tableCellRowIndex="19" tableCellColumnIndex="0" width="320" height="76">Enforcement Eligibility</table-cell>
+    </table>
+    <table id="139:4200" x="1066" y="557" tableNumRows="17" tableNumColumns="2" width="979" height="1328">
+      <table-cell id="T139:4200;139:163;139:181" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="410" height="76">Attribute</table-cell>
+      <table-cell id="T139:4200;139:163;139:182" x="410" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="569" height="76">کاربرد</table-cell>
+      <table-cell id="T139:4200;139:164;139:181" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="410" height="112">Debt Reason Code</table-cell>
+      <table-cell id="T139:4200;139:164;139:182" x="410" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="569" height="112">Duplicate Refund / Duplicate Cash-out / Manual Credit / Loan Disbursement Error</table-cell>
+      <table-cell id="T139:4200;139:165;139:181" x="0" y="188" tableCellRowIndex="2" tableCellColumnIndex="0" width="410" height="76">Originating Transaction ID</table-cell>
+      <table-cell id="T139:4200;139:165;139:182" x="410" y="188" tableCellRowIndex="2" tableCellColumnIndex="1" width="569" height="76">ارتباط با تراکنش اصلی</table-cell>
+      <table-cell id="T139:4200;139:166;139:181" x="0" y="264" tableCellRowIndex="3" tableCellColumnIndex="0" width="410" height="76">Duplicate Transaction ID</table-cell>
+      <table-cell id="T139:4200;139:166;139:182" x="410" y="264" tableCellRowIndex="3" tableCellColumnIndex="1" width="569" height="76">شناسایی تراکنش اضافه یا اشتباه</table-cell>
+      <table-cell id="T139:4200;139:168;139:181" x="0" y="340" tableCellRowIndex="4" tableCellColumnIndex="0" width="410" height="76">Created By</table-cell>
+      <table-cell id="T139:4200;139:168;139:182" x="410" y="340" tableCellRowIndex="4" tableCellColumnIndex="1" width="569" height="76">اپراتور ایجادکننده بدهی</table-cell>
+      <table-cell id="T139:4200;139:169;139:181" x="0" y="416" tableCellRowIndex="5" tableCellColumnIndex="0" width="410" height="76">Verified By</table-cell>
+      <table-cell id="T139:4200;139:169;139:182" x="410" y="416" tableCellRowIndex="5" tableCellColumnIndex="1" width="569" height="76">فرد تأییدکننده بدهی</table-cell>
+      <table-cell id="T139:4200;139:170;139:181" x="0" y="492" tableCellRowIndex="6" tableCellColumnIndex="0" width="410" height="76">Claimed Amount</table-cell>
+      <table-cell id="T139:4200;139:170;139:182" x="410" y="492" tableCellRowIndex="6" tableCellColumnIndex="1" width="569" height="76">مبلغ ادعایی اولیه</table-cell>
+      <table-cell id="T139:4200;139:171;139:181" x="0" y="568" tableCellRowIndex="7" tableCellColumnIndex="0" width="410" height="76">Verified Amount</table-cell>
+      <table-cell id="T139:4200;139:171;139:182" x="410" y="568" tableCellRowIndex="7" tableCellColumnIndex="1" width="569" height="76">مبلغ تأییدشده و قابل مطالبه</table-cell>
+      <table-cell id="T139:4200;139:172;139:181" x="0" y="644" tableCellRowIndex="8" tableCellColumnIndex="0" width="410" height="76">Additional Charges</table-cell>
+      <table-cell id="T139:4200;139:172;139:182" x="410" y="644" tableCellRowIndex="8" tableCellColumnIndex="1" width="569" height="76">هزینه یا سود احتمالی، در صورت وجود مبنای معتبر</table-cell>
+      <table-cell id="T139:4200;139:173;139:181" x="0" y="720" tableCellRowIndex="9" tableCellColumnIndex="0" width="410" height="76">Supporting Evidence</table-cell>
+      <table-cell id="T139:4200;139:173;139:182" x="410" y="720" tableCellRowIndex="9" tableCellColumnIndex="1" width="569" height="76">اسناد تراکنش، گزارش PSP، رسید و مدارک</table-cell>
+      <table-cell id="T139:4200;139:174;139:181" x="0" y="796" tableCellRowIndex="10" tableCellColumnIndex="0" width="410" height="76">Debt Creation Date</table-cell>
+      <table-cell id="T139:4200;139:174;139:182" x="410" y="796" tableCellRowIndex="10" tableCellColumnIndex="1" width="569" height="76">تاریخ ثبت بدهی</table-cell>
+      <table-cell id="T139:4200;139:175;139:181" x="0" y="872" tableCellRowIndex="11" tableCellColumnIndex="0" width="410" height="76">Incident Date</table-cell>
+      <table-cell id="T139:4200;139:175;139:182" x="410" y="872" tableCellRowIndex="11" tableCellColumnIndex="1" width="569" height="76">تاریخ وقوع خطا</table-cell>
+      <table-cell id="T139:4200;139:176;139:181" x="0" y="948" tableCellRowIndex="12" tableCellColumnIndex="0" width="410" height="76">Recovery Due Date</table-cell>
+      <table-cell id="T139:4200;139:176;139:182" x="410" y="948" tableCellRowIndex="12" tableCellColumnIndex="1" width="569" height="76">مهلت پرداخت، در صورت تعیین</table-cell>
+      <table-cell id="T139:4200;139:177;139:181" x="0" y="1024" tableCellRowIndex="13" tableCellColumnIndex="0" width="410" height="76">Payment Channels</table-cell>
+      <table-cell id="T139:4200;139:177;139:182" x="410" y="1024" tableCellRowIndex="13" tableCellColumnIndex="1" width="569" height="76">روش‌های مجاز برای بازپرداخت</table-cell>
+      <table-cell id="T139:4200;139:178;139:181" x="0" y="1100" tableCellRowIndex="14" tableCellColumnIndex="0" width="410" height="76">Dispute Status</table-cell>
+      <table-cell id="T139:4200;139:178;139:182" x="410" y="1100" tableCellRowIndex="14" tableCellColumnIndex="1" width="569" height="76">وضعیت اعتراض یا اختلاف</table-cell>
+      <table-cell id="T139:4200;139:179;139:181" x="0" y="1176" tableCellRowIndex="15" tableCellColumnIndex="0" width="410" height="76">Recovery Status</table-cell>
+      <table-cell id="T139:4200;139:179;139:182" x="410" y="1176" tableCellRowIndex="15" tableCellColumnIndex="1" width="569" height="76">وضعیت پیگیری و وصول</table-cell>
+      <table-cell id="T139:4200;139:180;139:181" x="0" y="1252" tableCellRowIndex="16" tableCellColumnIndex="0" width="410" height="76">Custom Attributes</table-cell>
+      <table-cell id="T139:4200;139:180;139:182" x="410" y="1252" tableCellRowIndex="16" tableCellColumnIndex="1" width="569" height="76">ویژگی‌های اختصاصی پرونده</table-cell>
+    </table>
+    <frame id="143:4631" name="Group 1" x="3122" y="419" width="1052" height="430">
+      <shape-with-text id="143:4632" x="3122" y="419" width="1052" height="430" name="SQUARE"></shape-with-text>
+      <text id="143:4633" name="Payment status" x="3183" y="462" width="178" height="36" />
+      <text id="143:4634" name="Penalty status" x="3449" y="462" width="163" height="36" />
+      <text id="143:4635" name="Due status" x="3701" y="462" width="123" height="36" />
+      <text id="143:4636" name="Collection status" x="3918" y="462" width="193" height="36" />
+      <shape-with-text id="143:4637" x="3183" y="519" width="178" height="110" name="SQUARE">پرداخت‌نشده
+بخشی پرداخت‌شده
+تسویه‌شده</shape-with-text>
+      <shape-with-text id="143:4638" x="3442" y="519" width="178" height="110" name="SQUARE">بدون جریمه
+دارای جریمه
+بخشودگی</shape-with-text>
+      <shape-with-text id="143:4639" x="3674" y="519" width="178" height="110" name="SQUARE">جاری
+سررسیدشده
+معوق</shape-with-text>
+      <shape-with-text id="143:4640" x="3918" y="519" width="178" height="110" name="SQUARE">عادی
+در حال پیگیری
+ارجاع‌شده به وصول</shape-with-text>
+    </frame>
+  </section>
+  <section id="96:775" name="Connecting features to attributes" x="15409" y="2421" width="5255" height="3270">
+    <sticky id="97:861" x="207" y="367" color="STICKY_YELLOW" author="Tina Khalaj" width="240" height="240">Repayment Progress</sticky>
+    <sticky id="97:899" x="207" y="753" color="STICKY_GREEN" author="Tina Khalaj" width="240" height="240">Due Date Modification/ Payment Deferral</sticky>
+    <sticky id="97:906" x="511" y="753" color="STICKY_GREEN" author="Tina Khalaj" width="240" height="240">Debt Restructuring</sticky>
+    <sticky id="97:868" x="511" y="367" color="STICKY_YELLOW" author="Tina Khalaj" width="240" height="240">Purchase-to-Debt Traceability</sticky>
+    <sticky id="97:878" x="815" y="367" color="STICKY_YELLOW" author="Tina Khalaj" width="240" height="240">Automatic Payment</sticky>
+    <sticky id="98:956" x="815" y="753" color="STICKY_YELLOW" author="Tina Khalaj" width="240" height="240">Updated Repayment Schedule</sticky>
+    <sticky id="98:963" x="1119" y="753" color="STICKY_YELLOW" author="Tina Khalaj" width="240" height="240">Repayment Behavior Insights</sticky>
+    <sticky id="97:885" x="1119" y="367" color="STICKY_YELLOW" author="Tina Khalaj" width="240" height="240">Scheduled Payment</sticky>
+    <sticky id="97:892" x="1423" y="367" color="STICKY_RED" author="Tina Khalaj" width="240" height="240">Smart Payment Allocation</sticky>
+    <table id="102:977" x="1939" y="349" tableNumRows="10" tableNumColumns="4" width="1377.5078125" height="1048">
+      <table-cell id="T102:977;102:85;102:95" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="302.626953125" height="76">Attribute</table-cell>
+      <table-cell id="T102:977;102:85;102:96" x="302.626953125" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="325.626953125" height="76">نیاز کاربر</table-cell>
+      <table-cell id="T102:977;102:85;102:97" x="628.25390625" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="350.626953125" height="76">Opportunity</table-cell>
+      <table-cell id="T102:977;102:85;102:98" x="978.880859375" y="0" tableCellRowIndex="0" tableCellColumnIndex="3" width="398.626953125" height="76">فیچرهای احتمالی</table-cell>
+      <table-cell id="T102:977;102:86;102:95" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="302.626953125" height="112">Due Date</table-cell>
+      <table-cell id="T102:977;102:86;102:96" x="302.626953125" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="325.626953125" height="112">بدانم چه زمانی باید پرداخت کنم</table-cell>
+      <table-cell id="T102:977;102:86;102:97" x="628.25390625" y="76" tableCellRowIndex="1" tableCellColumnIndex="2" width="350.626953125" height="112">کمک به برنامه‌ریزی بازپرداخت</table-cell>
+      <table-cell id="T102:977;102:86;102:98" x="978.880859375" y="76" tableCellRowIndex="1" tableCellColumnIndex="3" width="398.626953125" height="112">Calendar، Reminder، Upcoming Payments</table-cell>
+      <table-cell id="T102:977;102:87;102:95" x="0" y="188" tableCellRowIndex="2" tableCellColumnIndex="0" width="302.626953125" height="112">Outstanding Balance</table-cell>
+      <table-cell id="T102:977;102:87;102:96" x="302.626953125" y="188" tableCellRowIndex="2" tableCellColumnIndex="1" width="325.626953125" height="112">بدانم چقدر بدهکارم</table-cell>
+      <table-cell id="T102:977;102:87;102:97" x="628.25390625" y="188" tableCellRowIndex="2" tableCellColumnIndex="2" width="350.626953125" height="112">شفاف‌سازی تعهدات مالی</table-cell>
+      <table-cell id="T102:977;102:87;102:98" x="978.880859375" y="188" tableCellRowIndex="2" tableCellColumnIndex="3" width="398.626953125" height="112">Debt Summary، Progress، Breakdown</table-cell>
+      <table-cell id="T102:977;102:88;102:95" x="0" y="300" tableCellRowIndex="3" tableCellColumnIndex="0" width="302.626953125" height="112">Paid Amount</table-cell>
+      <table-cell id="T102:977;102:88;102:96" x="302.626953125" y="300" tableCellRowIndex="3" tableCellColumnIndex="1" width="325.626953125" height="112">بدانم پرداخت من چه اثری داشته</table-cell>
+      <table-cell id="T102:977;102:88;102:97" x="628.25390625" y="300" tableCellRowIndex="3" tableCellColumnIndex="2" width="350.626953125" height="112">قابل فهم کردن نتیجه پرداخت</table-cell>
+      <table-cell id="T102:977;102:88;102:98" x="978.880859375" y="300" tableCellRowIndex="3" tableCellColumnIndex="3" width="398.626953125" height="112">Payment History، Remaining Balance</table-cell>
+      <table-cell id="T102:977;102:89;102:95" x="0" y="412" tableCellRowIndex="4" tableCellColumnIndex="0" width="302.626953125" height="112">Partial Payment</table-cell>
+      <table-cell id="T102:977;102:89;102:96" x="302.626953125" y="412" tableCellRowIndex="4" tableCellColumnIndex="1" width="325.626953125" height="112">بتوانم با موجودی کمتر پرداخت کنم</table-cell>
+      <table-cell id="T102:977;102:89;102:97" x="628.25390625" y="412" tableCellRowIndex="4" tableCellColumnIndex="2" width="350.626953125" height="112">انعطاف در بازپرداخت</table-cell>
+      <table-cell id="T102:977;102:89;102:98" x="978.880859375" y="412" tableCellRowIndex="4" tableCellColumnIndex="3" width="398.626953125" height="112">Custom Amount، Partial Payment</table-cell>
+      <table-cell id="T102:977;102:90;102:95" x="0" y="524" tableCellRowIndex="5" tableCellColumnIndex="0" width="302.626953125" height="76">Penalty</table-cell>
+      <table-cell id="T102:977;102:90;102:96" x="302.626953125" y="524" tableCellRowIndex="5" tableCellColumnIndex="1" width="325.626953125" height="76">بدانم چرا بدهی افزایش یافته</table-cell>
+      <table-cell id="T102:977;102:90;102:97" x="628.25390625" y="524" tableCellRowIndex="5" tableCellColumnIndex="2" width="350.626953125" height="76">قابل فهم کردن هزینه تأخیر</table-cell>
+      <table-cell id="T102:977;102:90;102:98" x="978.880859375" y="524" tableCellRowIndex="5" tableCellColumnIndex="3" width="398.626953125" height="76">Penalty Breakdown، Explanation</table-cell>
+      <table-cell id="T102:977;102:91;102:95" x="0" y="600" tableCellRowIndex="6" tableCellColumnIndex="0" width="302.626953125" height="112">Debt Status</table-cell>
+      <table-cell id="T102:977;102:91;102:96" x="302.626953125" y="600" tableCellRowIndex="6" tableCellColumnIndex="1" width="325.626953125" height="112">بدانم کدام بدهی نیاز به اقدام دارد</table-cell>
+      <table-cell id="T102:977;102:91;102:97" x="628.25390625" y="600" tableCellRowIndex="6" tableCellColumnIndex="2" width="350.626953125" height="112">اولویت‌بندی تعهدات</table-cell>
+      <table-cell id="T102:977;102:91;102:98" x="978.880859375" y="600" tableCellRowIndex="6" tableCellColumnIndex="3" width="398.626953125" height="112">Status، Filter، Action CTA</table-cell>
+      <table-cell id="T102:977;102:92;102:95" x="0" y="712" tableCellRowIndex="7" tableCellColumnIndex="0" width="302.626953125" height="112">Multiple Contracts</table-cell>
+      <table-cell id="T102:977;102:92;102:96" x="302.626953125" y="712" tableCellRowIndex="7" tableCellColumnIndex="1" width="325.626953125" height="112">بدهی‌ها را یکجا مدیریت کنم</table-cell>
+      <table-cell id="T102:977;102:92;102:97" x="628.25390625" y="712" tableCellRowIndex="7" tableCellColumnIndex="2" width="350.626953125" height="112">یکپارچه‌سازی تجربه</table-cell>
+      <table-cell id="T102:977;102:92;102:98" x="978.880859375" y="712" tableCellRowIndex="7" tableCellColumnIndex="3" width="398.626953125" height="112">Unified Overview، Combined Payment</table-cell>
+      <table-cell id="T102:977;102:93;102:95" x="0" y="824" tableCellRowIndex="8" tableCellColumnIndex="0" width="302.626953125" height="112">Credit Type</table-cell>
+      <table-cell id="T102:977;102:93;102:96" x="302.626953125" y="824" tableCellRowIndex="8" tableCellColumnIndex="1" width="325.626953125" height="112">اثر پرداخت بر اعتبارم را بدانم</table-cell>
+      <table-cell id="T102:977;102:93;102:97" x="628.25390625" y="824" tableCellRowIndex="8" tableCellColumnIndex="2" width="350.626953125" height="112">قابل پیش‌بینی کردن اعتبار قابل استفاده</table-cell>
+      <table-cell id="T102:977;102:93;102:98" x="978.880859375" y="824" tableCellRowIndex="8" tableCellColumnIndex="3" width="398.626953125" height="112">Credit Recovery Details</table-cell>
+      <table-cell id="T102:977;102:94;102:95" x="0" y="936" tableCellRowIndex="9" tableCellColumnIndex="0" width="302.626953125" height="112">Refund</table-cell>
+      <table-cell id="T102:977;102:94;102:96" x="302.626953125" y="936" tableCellRowIndex="9" tableCellColumnIndex="1" width="325.626953125" height="112">بدانم بدهی‌ام پس از برگشت خرید چه تغییری می‌کند</table-cell>
+      <table-cell id="T102:977;102:94;102:97" x="628.25390625" y="936" tableCellRowIndex="9" tableCellColumnIndex="2" width="350.626953125" height="112">شفاف‌سازی اصلاحات مالی</table-cell>
+      <table-cell id="T102:977;102:94;102:98" x="978.880859375" y="936" tableCellRowIndex="9" tableCellColumnIndex="3" width="398.626953125" height="112">Refund Tracking، Updated Details</table-cell>
+    </table>
+    <shape-with-text id="103:1678" x="207" y="206" width="1456" height="77" name="ROUNDED_RECTANGLE">Features</shape-with-text>
+  </section>
+  <section id="103:1681" name="Discovery questions" x="20842" y="2421" width="3618" height="2885">
+    <sticky id="103:1865" x="350" y="408" color="STICKY_TEAL" author="Tina Khalaj" width="358" height="358">آیا کاربران تفاوت بدهی کل، قسط جاری، مانده و جریمه را درک می‌کنند؟</sticky>
+    <sticky id="103:1872" x="897" y="408" color="STICKY_TEAL" author="Tina Khalaj" width="358" height="358">آیا کاربران اقساط و بدهی‌های خود را پیدا می‌کنند؟</sticky>
+    <sticky id="103:1879" x="1391" y="408" color="STICKY_TEAL" author="Tina Khalaj" width="358" height="358">چرا بعضی کاربران کامل، بعضی جزئی و بعضی دیر پرداخت می‌کنند؟</sticky>
+    <sticky id="103:1886" x="1885" y="408" color="STICKY_TEAL" author="Tina Khalaj" width="358" height="358">در چه مرحله‌ای پرداخت ناموفق می‌شود؟</sticky>
+    <sticky id="103:1900" x="2873" y="408" color="STICKY_TEAL" author="Tina Khalaj" width="358" height="358">کاربرانی که چند نوع بدهی دارند چطور آن‌ها را مدیریت می‌کنند؟</sticky>
+    <sticky id="120:4178" x="2406" y="408" color="STICKY_TEAL" author="Tina Khalaj" width="358" height="358">اولویت پرداخت بدهی برای کاربران چطور تعیین می‌شود؟</sticky>
+  </section>
+  <section id="93:754" name="Debt concept distributions" x="1125" y="2421" width="2526" height="3724">
+    <text id="105:3826" name="۱. بر اساس منشأ بدهی (Debt Source)" x="1506" y="241.45458984375" width="740" height="60" />
+    <text id="105:3875" name="۲. بر اساس وضعیت زمانی (Due Status)" x="1506" y="994.45458984375" width="740" height="60" />
+    <text id="107:3922" name="۳. بر اساس وضعیت پرداخت (Payment Status)" x="1163" y="1668.45458984375" width="1083" height="60" />
+    <text id="109:3962" name="۴. بر اساس ماهیت مبلغ (Debt Components)" x="1163" y="2342.45458984375" width="1083" height="60" />
+    <text id="109:4009" name="۵. بر اساس ساختار بازپرداخت (Repayment Structure)" x="1163" y="3016.45458984375" width="1083" height="60" />
+    <shape-with-text id="105:3847" x="193" y="163" width="2140" height="705" name="SQUARE"></shape-with-text>
+    <shape-with-text id="105:3876" x="193" y="916" width="2140" height="621" name="SQUARE"></shape-with-text>
+    <shape-with-text id="107:3923" x="193" y="1590" width="2140" height="621" name="SQUARE"></shape-with-text>
+    <shape-with-text id="109:3963" x="193" y="2264" width="2140" height="621" name="SQUARE"></shape-with-text>
+    <shape-with-text id="109:4010" x="193" y="2938" width="2140" height="621" name="SQUARE"></shape-with-text>
+    <frame id="105:3868" name="Group 8" x="1524" y="354.272705078125" width="722" height="36">
+      <text id="105:3853" name="Text" x="2105" y="354.272705078125" width="141" height="36" />
+      <text id="105:3864" name="Text" x="1524" y="354.272705078125" width="581" height="36" />
+    </frame>
+    <frame id="105:3877" name="Group 10" x="1498" y="1107.272705078125" width="731" height="36">
+      <text id="105:3878" name="Text" x="2079" y="1107.272705078125" width="150" height="36" />
+      <text id="105:3879" name="Text" x="1498" y="1107.272705078125" width="581" height="36" />
+    </frame>
+    <frame id="107:3924" name="Group 15" x="1498" y="1781.272705078125" width="748" height="36">
+      <text id="107:3925" name="Text" x="2079" y="1781.272705078125" width="167" height="36" />
+      <text id="107:3926" name="Text" x="1498" y="1781.272705078125" width="581" height="36" />
+    </frame>
+    <frame id="109:3964" name="Group 20" x="1484" y="2455.272705078125" width="762" height="36">
+      <text id="109:3965" name="Text" x="2065" y="2455.272705078125" width="181" height="36" />
+      <text id="109:3966" name="Text" x="1484" y="2455.272705078125" width="581" height="36" />
+    </frame>
+    <frame id="109:4011" name="Group 25" x="1397" y="3129.272705078125" width="849" height="36">
+      <text id="109:4012" name="Text" x="1978" y="3129.272705078125" width="268" height="36" />
+      <text id="109:4013" name="Text" x="1397" y="3129.272705078125" width="581" height="36" />
+    </frame>
+    <frame id="105:3869" name="Group 9" x="1524" y="416" width="722" height="36">
+      <text id="105:3870" name="Text" x="2105" y="416" width="141" height="36" />
+      <text id="105:3871" name="Text" x="1524" y="416" width="581" height="36" />
+    </frame>
+    <frame id="117:4147" name="Group 31" x="1161" y="540" width="1085" height="216">
+      <text id="117:4148" name="Text" x="1742" y="540" width="504" height="36" />
+      <text id="117:4149" name="Text" x="1161" y="540" width="581" height="216" />
+    </frame>
+    <frame id="117:4144" name="Group 30" x="1268" y="478" width="978" height="36">
+      <text id="117:4145" name="Text" x="1849" y="478" width="397" height="36" />
+      <text id="117:4146" name="Text" x="1268" y="478" width="581" height="36" />
+    </frame>
+    <frame id="105:3880" name="Group 11" x="1507" y="1169" width="722" height="36">
+      <text id="105:3881" name="Text" x="2088" y="1169" width="141" height="36" />
+      <text id="105:3882" name="Text" x="1507" y="1169" width="581" height="36" />
+    </frame>
+    <frame id="107:3927" name="Group 16" x="1420" y="1843" width="826" height="36">
+      <text id="107:3928" name="Text" x="2001" y="1843" width="245" height="36" />
+      <text id="107:3929" name="Text" x="1420" y="1843" width="581" height="36" />
+    </frame>
+    <frame id="109:3967" name="Group 21" x="1484" y="2517" width="762" height="36.272705078125">
+      <text id="109:3968" name="Text" x="2089" y="2517" width="157" height="36" />
+      <text id="109:3969" name="Text" x="1484" y="2517.2727279663086" width="581" height="36" />
+    </frame>
+    <frame id="109:4014" name="Group 26" x="1421" y="3191" width="825" height="36.272705078125">
+      <text id="109:4015" name="Text" x="2026" y="3191" width="220" height="36" />
+      <text id="109:4016" name="Text" x="1421" y="3191.2727279663086" width="581" height="36" />
+    </frame>
+    <frame id="106:3910" name="Group 12" x="1471" y="1245" width="758" height="36">
+      <text id="106:3911" name="Text" x="2052" y="1245" width="177" height="36" />
+      <text id="106:3912" name="Text" x="1471" y="1245" width="581" height="36" />
+    </frame>
+    <frame id="107:3930" name="Group 17" x="1471" y="1919" width="775" height="36">
+      <text id="107:3931" name="Text" x="2052" y="1919" width="194" height="36" />
+      <text id="107:3932" name="Text" x="1471" y="1919" width="581" height="36" />
+    </frame>
+    <frame id="109:3970" name="Group 22" x="1471" y="2593" width="775" height="36">
+      <text id="109:3971" name="Text" x="2052" y="2593" width="194" height="36" />
+      <text id="109:3972" name="Text" x="1471" y="2593" width="581" height="36" />
+    </frame>
+    <frame id="109:4017" name="Group 27" x="1396" y="3260" width="850" height="36">
+      <text id="109:4018" name="Text" x="1977" y="3260" width="269" height="36" />
+      <text id="109:4019" name="Text" x="1396" y="3260" width="581" height="36" />
+    </frame>
+    <frame id="106:3916" name="Group 13" x="1398" y="1307" width="831" height="36">
+      <text id="106:3917" name="Text" x="2031" y="1307" width="198" height="36" />
+      <text id="106:3918" name="Text" x="1398" y="1307" width="633" height="36" />
+    </frame>
+    <frame id="107:3933" name="Group 18" x="1415" y="1981" width="831" height="36">
+      <text id="107:3934" name="Text" x="2048" y="1981" width="198" height="36" />
+      <text id="107:3935" name="Text" x="1415" y="1981" width="633" height="36" />
+    </frame>
+    <frame id="109:3973" name="Group 23" x="1415" y="2655" width="831" height="36">
+      <text id="109:3974" name="Text" x="2048" y="2655" width="198" height="36" />
+      <text id="109:3975" name="Text" x="1415" y="2655" width="633" height="36" />
+    </frame>
+    <frame id="109:4020" name="Group 28" x="1352" y="3329" width="894" height="36">
+      <text id="109:4021" name="Text" x="1985" y="3329" width="261" height="36" />
+      <text id="109:4022" name="Text" x="1352" y="3329" width="633" height="36" />
+    </frame>
+    <frame id="107:3919" name="Group 14" x="1398" y="1383" width="831" height="36">
+      <text id="107:3920" name="Text" x="2031" y="1383" width="198" height="36" />
+      <text id="107:3921" name="Text" x="1398" y="1383" width="633" height="36" />
+    </frame>
+    <frame id="107:3936" name="Group 19" x="1386" y="2057" width="860" height="36">
+      <text id="107:3937" name="Text" x="2019" y="2057" width="227" height="36" />
+      <text id="107:3938" name="Text" x="1386" y="2057" width="633" height="36" />
+    </frame>
+    <frame id="109:3976" name="Group 24" x="1386" y="2731" width="860" height="36">
+      <text id="109:3977" name="Text" x="2019" y="2731" width="227" height="36" />
+      <text id="109:3978" name="Text" x="1386" y="2731" width="633" height="36" />
+    </frame>
+    <frame id="109:4023" name="Group 29" x="1386" y="3405" width="860" height="36">
+      <text id="109:4024" name="Text" x="2019" y="3405" width="227" height="36" />
+      <text id="109:4025" name="Text" x="1386" y="3405" width="633" height="36" />
+    </frame>
+  </section>
+  <section id="111:4057" name="Debt Use cases" x="3874" y="2426" width="2526" height="1733">
+    <table id="80:1139" x="165" y="313" tableNumRows="7" tableNumColumns="3" width="1100" height="1324">
+      <table-cell id="T80:1139;80:4;80:6" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="380" height="76">نوع بدهی</table-cell>
+      <table-cell id="T80:1139;80:4;80:7" x="380" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="380" height="76">توضیح</table-cell>
+      <table-cell id="T80:1139;80:4;80:8" x="760" y="0" tableCellRowIndex="0" tableCellColumnIndex="2" width="340" height="76">لاین مرتبط</table-cell>
+      <table-cell id="T80:1139;80:5;80:6" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="380" height="184">بدهی اعتبار مازاد دریافت شده از کیف ثروت</table-cell>
+      <table-cell id="T80:1139;80:5;80:7" x="380" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="380" height="184">کاربر‌هایی که از درامد ثابت کیف ثروت اعتبار دریافت میکنن، چون ۵۰٪ بیشتر اعتبار میگیرن، ممکنه این مقدار رو نکول کنن</table-cell>
+      <table-cell id="T80:1139;80:5;80:8" x="760" y="76" tableCellRowIndex="1" tableCellColumnIndex="2" width="340" height="184">Wealth</table-cell>
+      <table-cell id="T80:1139;84:0;80:6" x="0" y="260" tableCellRowIndex="2" tableCellColumnIndex="0" width="380" height="112">بدهی‌های حقوقی</table-cell>
+      <table-cell id="T80:1139;84:0;80:7" x="380" y="260" tableCellRowIndex="2" tableCellColumnIndex="1" width="380" height="112">مخارجی که وقتی کاربری رو دادگاهی میکنن ایجاد میشه</table-cell>
+      <table-cell id="T80:1139;84:0;80:8" x="760" y="260" tableCellRowIndex="2" tableCellColumnIndex="2" width="340" height="112">Debt Collection</table-cell>
+      <table-cell id="T80:1139;84:1;80:6" x="0" y="372" tableCellRowIndex="3" tableCellColumnIndex="0" width="380" height="184">Double refund</table-cell>
+      <table-cell id="T80:1139;84:1;80:7" x="380" y="372" tableCellRowIndex="3" tableCellColumnIndex="1" width="380" height="184">کاربرهایی که خریدشون رو ریفاند میکنن، ممکنه دوبار ریفاند براشون ثبت بشه و دو برابر پول برکشت داده بشه بهشون</table-cell>
+      <table-cell id="T80:1139;84:1;80:8" x="760" y="372" tableCellRowIndex="3" tableCellColumnIndex="2" width="340" height="184">Techops</table-cell>
+      <table-cell id="T80:1139;93:71;80:6" x="0" y="556" tableCellRowIndex="4" tableCellColumnIndex="0" width="380" height="220">سایر</table-cell>
+      <table-cell id="T80:1139;93:71;80:7" x="380" y="556" tableCellRowIndex="4" tableCellColumnIndex="1" width="380" height="220">ما وام یک کاربری رو آرکایو کردیم. یک مدیری رفته بدون هماهنگی والت کاربر رو به همون مبلغ شارژ کرده و کاربر مبلغ رو برداشت کرده. بدون اینکه قسط براش ساخته بشه</table-cell>
+      <table-cell id="T80:1139;93:71;80:8" x="760" y="556" tableCellRowIndex="4" tableCellColumnIndex="2" width="340" height="220">Operation</table-cell>
+      <table-cell id="T80:1139;100:84;80:6" x="0" y="776" tableCellRowIndex="5" tableCellColumnIndex="0" width="380" height="292">جریمه‌های بعد از تسویه ما با بانک</table-cell>
+      <table-cell id="T80:1139;100:84;80:7" x="380" y="776" tableCellRowIndex="5" tableCellColumnIndex="1" width="380" height="292">ما بعد از یک مدتی که فاند پرووایدر مشخص میکنه (۲۸۰ روز) کل بدهی کاربر رو از جیب خودمون با بانک تسویه میکنیم. جریمه‌هایی که از این به بعد شامل کاربر میشه رو دیگه خودمون باید حساب کنیم و ازش بگیریم</table-cell>
+      <table-cell id="T80:1139;100:84;80:8" x="760" y="776" tableCellRowIndex="5" tableCellColumnIndex="2" width="340" height="292">Legal</table-cell>
+      <table-cell id="T80:1139;128:158;80:6" x="0" y="1068" tableCellRowIndex="6" tableCellColumnIndex="0" width="380" height="256">Double cashout</table-cell>
+      <table-cell id="T80:1139;128:158;80:7" x="380" y="1068" tableCellRowIndex="6" tableCellColumnIndex="1" width="380" height="256">کاربر از والت کش‌اوت میزنه، سمت psp خطا میده و تکاپس خودش ریترای میکنه، بعد هم خود psp پول رو برای کاربر واریز میکنه هم techops یا اینکه والتش رو به همون مبلغ دوباره شارژ میکنن</table-cell>
+      <table-cell id="T80:1139;128:158;80:8" x="760" y="1068" tableCellRowIndex="6" tableCellColumnIndex="2" width="340" height="256">Techops</table-cell>
+    </table>
+  </section>
+  <section id="139:4310" name="Debt Creation &amp; Management Workspace" x="12569" y="2426" width="2526" height="2286">
+    <table id="139:4354" x="185" y="421" tableNumRows="15" tableNumColumns="2" width="960" height="1140">
+      <table-cell id="T139:4354;139:183;139:198" x="0" y="0" tableCellRowIndex="0" tableCellColumnIndex="0" width="413.7802734375" height="76">Feature</table-cell>
+      <table-cell id="T139:4354;139:183;139:199" x="413.7802734375" y="0" tableCellRowIndex="0" tableCellColumnIndex="1" width="546.2197265625" height="76">رفتار موردنیاز</table-cell>
+      <table-cell id="T139:4354;139:184;139:198" x="0" y="76" tableCellRowIndex="1" tableCellColumnIndex="0" width="413.7802734375" height="76">Create Debt</table-cell>
+      <table-cell id="T139:4354;139:184;139:199" x="413.7802734375" y="76" tableCellRowIndex="1" tableCellColumnIndex="1" width="546.2197265625" height="76">ایجاد رکورد بدهی برای کاربر</table-cell>
+      <table-cell id="T139:4354;139:185;139:198" x="0" y="152" tableCellRowIndex="2" tableCellColumnIndex="0" width="413.7802734375" height="76">Save as Draft</table-cell>
+      <table-cell id="T139:4354;139:185;139:199" x="413.7802734375" y="152" tableCellRowIndex="2" tableCellColumnIndex="1" width="546.2197265625" height="76">ساخت بدهی اولیه بدون تکمیل تمام Attributeها</table-cell>
+      <table-cell id="T139:4354;139:186;139:198" x="0" y="228" tableCellRowIndex="3" tableCellColumnIndex="0" width="413.7802734375" height="76">Custom Attributes</table-cell>
+      <table-cell id="T139:4354;139:186;139:199" x="413.7802734375" y="228" tableCellRowIndex="3" tableCellColumnIndex="1" width="546.2197265625" height="76">افزودن فیلدهای اختصاصی به بدهی</table-cell>
+      <table-cell id="T139:4354;139:187;139:198" x="0" y="304" tableCellRowIndex="4" tableCellColumnIndex="0" width="413.7802734375" height="76">Attach Evidence</table-cell>
+      <table-cell id="T139:4354;139:187;139:199" x="413.7802734375" y="304" tableCellRowIndex="4" tableCellColumnIndex="1" width="546.2197265625" height="76">اضافه‌کردن مدارک و رسیدها</table-cell>
+      <table-cell id="T139:4354;139:188;139:198" x="0" y="380" tableCellRowIndex="5" tableCellColumnIndex="0" width="413.7802734375" height="76">Edit Debt</table-cell>
+      <table-cell id="T139:4354;139:188;139:199" x="413.7802734375" y="380" tableCellRowIndex="5" tableCellColumnIndex="1" width="546.2197265625" height="76">اصلاح اطلاعات بدهی با ثبت تاریخچه تغییرات</table-cell>
+      <table-cell id="T139:4354;139:189;139:198" x="0" y="456" tableCellRowIndex="6" tableCellColumnIndex="0" width="413.7802734375" height="76">Verify Debt</table-cell>
+      <table-cell id="T139:4354;139:189;139:199" x="413.7802734375" y="456" tableCellRowIndex="6" tableCellColumnIndex="1" width="546.2197265625" height="76">بررسی وجود و مبلغ واقعی بدهی</table-cell>
+      <table-cell id="T139:4354;139:190;139:198" x="0" y="532" tableCellRowIndex="7" tableCellColumnIndex="0" width="413.7802734375" height="76">Approve / Activate</table-cell>
+      <table-cell id="T139:4354;139:190;139:199" x="413.7802734375" y="532" tableCellRowIndex="7" tableCellColumnIndex="1" width="546.2197265625" height="76">تأیید بدهی برای قابل مطالبه شدن</table-cell>
+      <table-cell id="T139:4354;139:191;139:198" x="0" y="608" tableCellRowIndex="8" tableCellColumnIndex="0" width="413.7802734375" height="76">Set Payment Options</table-cell>
+      <table-cell id="T139:4354;139:191;139:199" x="413.7802734375" y="608" tableCellRowIndex="8" tableCellColumnIndex="1" width="546.2197265625" height="76">انتخاب روش‌های پرداخت مجاز</table-cell>
+      <table-cell id="T139:4354;139:192;139:198" x="0" y="684" tableCellRowIndex="9" tableCellColumnIndex="0" width="413.7802734375" height="76">Generate Payment Link</table-cell>
+      <table-cell id="T139:4354;139:192;139:199" x="413.7802734375" y="684" tableCellRowIndex="9" tableCellColumnIndex="1" width="546.2197265625" height="76">تولید لینک پرداخت متصل به بدهی</table-cell>
+      <table-cell id="T139:4354;139:193;139:198" x="0" y="760" tableCellRowIndex="10" tableCellColumnIndex="0" width="413.7802734375" height="76">Assign Bank Transfer Details</table-cell>
+      <table-cell id="T139:4354;139:193;139:199" x="413.7802734375" y="760" tableCellRowIndex="10" tableCellColumnIndex="1" width="546.2197265625" height="76">تعیین اطلاعات شبا و شناسه واریز</table-cell>
+      <table-cell id="T139:4354;139:194;139:198" x="0" y="836" tableCellRowIndex="11" tableCellColumnIndex="0" width="413.7802734375" height="76">Record External Payment</table-cell>
+      <table-cell id="T139:4354;139:194;139:199" x="413.7802734375" y="836" tableCellRowIndex="11" tableCellColumnIndex="1" width="546.2197265625" height="76">ثبت پرداخت انجام‌شده خارج از اپلیکیشن</table-cell>
+      <table-cell id="T139:4354;139:195;139:198" x="0" y="912" tableCellRowIndex="12" tableCellColumnIndex="0" width="413.7802734375" height="76">Reconcile Payment</table-cell>
+      <table-cell id="T139:4354;139:195;139:199" x="413.7802734375" y="912" tableCellRowIndex="12" tableCellColumnIndex="1" width="546.2197265625" height="76">تطبیق پرداخت با بدهی صحیح</table-cell>
+      <table-cell id="T139:4354;139:196;139:198" x="0" y="988" tableCellRowIndex="13" tableCellColumnIndex="0" width="413.7802734375" height="76">Cancel / Reverse Debt</table-cell>
+      <table-cell id="T139:4354;139:196;139:199" x="413.7802734375" y="988" tableCellRowIndex="13" tableCellColumnIndex="1" width="546.2197265625" height="76">لغو یا اصلاح بدهی اشتباه</table-cell>
+      <table-cell id="T139:4354;139:197;139:198" x="0" y="1064" tableCellRowIndex="14" tableCellColumnIndex="0" width="413.7802734375" height="76">Audit Trail</table-cell>
+      <table-cell id="T139:4354;139:197;139:199" x="413.7802734375" y="1064" tableCellRowIndex="14" tableCellColumnIndex="1" width="546.2197265625" height="76">مشاهده همه اقدامات اپراتورها</table-cell>
+    </table>
+    <text id="140:4419" name="نیازمندی‌های داشبورد‌های آپریشن" x="199" y="262.7272644042969" width="932" height="96" />
+    <section id="239:2194" name="Section 1" x="1272" y="421" width="1059" height="1580">
+      <text id="143:4627" name="Operational flow to add debt in the system based on discovery (service design)" x="64" y="161.4545440673828" width="932" height="120" />
+      <frame id="143:4623" name="Group 32" x="199" y="391" width="661.43017578125" height="999.272705078125">
+        <text id="140:4429" name="Incident Detected" x="558" y="391.2727355957031" width="218" height="36" />
+        <text id="141:4449" name="Draft Debt Created" x="476" y="524.272705078125" width="300" height="36" />
+        <text id="141:4457" name="Evidence &amp; Attributes Added" x="339" y="657.272705078125" width="437" height="36" />
+        <text id="141:4465" name="Verification &amp; Approval" x="339" y="777.272705078125" width="437" height="36" />
+        <text id="142:4473" name="Debt Activated &amp; Customer Notified" x="339" y="910.272705078125" width="437" height="36" />
+        <text id="143:4485" name="Payment / Recovery" x="339" y="1043.272705078125" width="437" height="36" />
+        <text id="143:4493" name="Reconciliation" x="339" y="1176.272705078125" width="437" height="36" />
+        <text id="143:4501" name="Debt Updated / Closed" x="339" y="1309.272705078125" width="437" height="36" />
+        <text id="140:4439" name="شناسایی پرداخت اضافه یا واریز اشتباه" x="339" y="436.272705078125" width="437" height="36" />
+        <text id="141:4453" name="ساخت بدهی توسط اپراتور، حتی با اطلاعات اولیه محدود" x="199" y="569.272705078125" width="577" height="36" />
+        <text id="141:4461" name="تکمیل مبلغ، منشأ، مدارک و مشخصات بدهی" x="199" y="702.272705078125" width="577" height="36" />
+        <text id="142:4477" name="فعال‌شدن بدهی و اطلاع‌رسانی به کاربر" x="199" y="955.272705078125" width="577" height="36" />
+        <text id="143:4489" name="دریافت پرداخت از اپ، لینک پرداخت یا حواله بانکی" x="199" y="1088.272705078125" width="577" height="36" />
+        <text id="143:4497" name="تطبیق پرداخت با بدهی و بررسی مبلغ وصول‌شده" x="199" y="1221.272705078125" width="577" height="36" />
+        <text id="143:4505" name="به‌روزرسانی مانده یا تسویه کامل بدهی" x="199" y="1354.272705078125" width="577" height="36" />
+        <text id="141:4469" name="بررسی واقعی‌بودن بدهی، مبلغ و مبنای مطالبه" x="199" y="822.272705078125" width="577" height="36" />
+        <widget id="143:4516" name="Badgekit - Status Badges &amp; Labels" x="813" y="391" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4517" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4518" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4519" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4520" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4521" name="1" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4532" name="Badgekit - Status Badges &amp; Labels" x="813" y="524" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4533" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4534" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4535" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4536" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4537" name="2" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4541" name="Badgekit - Status Badges &amp; Labels" x="813" y="657" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4542" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4543" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4544" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4545" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4546" name="3" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4553" name="Badgekit - Status Badges &amp; Labels" x="813" y="777" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4554" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4555" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4556" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4557" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4558" name="4" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4562" name="Badgekit - Status Badges &amp; Labels" x="813" y="923" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4563" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4564" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4565" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4566" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4567" name="5" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4571" name="Badgekit - Status Badges &amp; Labels" x="813" y="1043" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4572" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4573" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4574" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4575" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4576" name="6" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4580" name="Badgekit - Status Badges &amp; Labels" x="813" y="1176" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4581" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4582" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4583" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4584" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4585" name="7" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <widget id="143:4589" name="Badgekit - Status Badges &amp; Labels" x="813" y="1309" width="47.43016052246094" height="67.98516845703125">
+          <frame id="143:4590" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+            <frame id="143:4591" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+              <frame id="143:4592" name="Frame" x="0" y="0" width="47.43016052246094" height="67.98516845703125">
+                <frame id="143:4593" name="Frame" x="4.326328754425049" y="4.326328754425049" width="38.777503967285156" height="59.3325080871582">
+                  <text id="143:4594" name="8" x="9.888751983642578" y="8.666254043579102" width="19" height="42" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </widget>
+        <connector id="143:4595" x="836.71484375" y="464.98516845703125" connectorStart="143:4516" connectorStartCap="NONE" connectorEnd="143:4532" connectorEndCap="NONE"></connector>
+        <connector id="143:4599" x="836.71484375" y="597.9851684570312" connectorStart="143:4532" connectorStartCap="NONE" connectorEnd="143:4541" connectorEndCap="NONE"></connector>
+        <connector id="143:4603" x="836.71484375" y="730.9851684570312" connectorStart="143:4541" connectorStartCap="NONE" connectorEnd="143:4553" connectorEndCap="NONE"></connector>
+        <connector id="143:4607" x="836.71484375" y="850.9851684570312" connectorStart="143:4553" connectorStartCap="NONE" connectorEnd="143:4562" connectorEndCap="NONE"></connector>
+        <connector id="143:4611" x="836.71484375" y="996.985107421875" connectorStart="143:4562" connectorStartCap="NONE" connectorEnd="143:4571" connectorEndCap="NONE"></connector>
+        <connector id="143:4615" x="836.71484375" y="1116.985107421875" connectorStart="143:4571" connectorStartCap="NONE" connectorEnd="143:4580" connectorEndCap="NONE"></connector>
+        <connector id="143:4619" x="836.71484375" y="1249.985107421875" connectorStart="143:4580" connectorStartCap="NONE" connectorEnd="143:4589" connectorEndCap="NONE"></connector>
+      </frame>
+    </section>
+  </section>
+</section>

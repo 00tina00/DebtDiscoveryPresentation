@@ -1,0 +1,10 @@
+{
+  "description": "Explore a visual, interactive discovery presentation that clarifies debt and installment attributes, relationships, and product implications for Digipay teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
